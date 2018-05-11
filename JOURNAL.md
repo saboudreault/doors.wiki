@@ -12,4 +12,15 @@ _"Une série d'exercices de style, dans laquelle les portes sont les personnages
 Finalement, je crois que quelque chose de très pur peut sortir d'une telle méthode. La première étape sera de créer une série de comportements de portes, sans but précis: lookAt, détection de direction, de input, triggers, détection de frustum, etc. La seconde sera de faire une série d'espaces avec ou sans ces comportements, et voir ce qui en sort. Le challenge sera de porter attention aux résultats, noter ce que je trouve intéressant, et de creuser vers ces nouvelles directions.
 
 # 09/05/18 11:13, ou la première démo
-![](img/door1.png)
+![](img/demo1a.png)
+
+![](img/demo1b.png)
+
+![](img/demo1c.png)
+Comme quoi une bonne deadline immuable est toujours le meilleur remède pour la page blanche, j'ai craché lundi soir la première démo de Doors après une bonne semaine et demie de préprod franchement molle. Une fois de plus, le déclic s'est fait au moment ou je me suis mis à moins réfléchir au comportement des porte et en m'attardant plutôt à la mise-en-scène globale de la chose.
+
+![](img/plan1.jpg)
+Cette page reflète les restants ce mon projet de 2017: une demie-douzaine de setups qui tente d'apposer une métaphone à un comportement. J'ai depuis un bout abandonné l'idée d'avoir une métaphore précise; le seul comportement est pour moi suffisant.
+
+![](img/plan2.jpg)
+La veille de la présentation, j'ai sketché cette simple succession de cinq salles. Le mot d'ordre était la répétition: cinq salles vides avec un rythme lent. J'ai aussi décidé de laisser tomber une forme quelconque aux pièces pour accentuer cette répétion, et plutôt miser sur des variantes telles que le texte et la couleur. Ce plan s'inspire beaucoup plus que j'oserais me l'imaginer de ma vignette Un homme moderne: une expérience tissée serrée de "beats" qui s'enchaîne l'un après l'autre d'après le mouvement/position/orientation du joueur.
