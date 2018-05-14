@@ -1,9 +1,3 @@
-
-
-
-[wip]: <> (ou la valeur incertaine d'une simulation Ce plan s'inspire beaucoup plus que j'oserais me l'imaginer de ma vignette Un homme moderne: une expérience tissée serrée de "beats" qui s'enchaîne l'un après l'autre d'après le mouvement/position/orientation du joueur.)
-
-
 # 09/05/18 11:13, ou quelques commentaires sur la réflection, le design et le _backtalk_
 
 ## Réflection
