@@ -1,4 +1,4 @@
-# 09/05/18 11:13, ou quelques commentaires sur la réflection, le design et le _backtalk_
+# 14/05/18 11:13, ou quelques commentaires sur la réflection, le design et le _backtalk_
 
 ## Réflection
 Un des textes m'ayant le plus influencé l'an dernier est une [entrevue](http://hci.stanford.edu/publications/bds/9-schon.html) entre John Bennett et Donald Schön. Dans celle-ci, Bennet, un UI designer, laisse élaborer Schön sur ce qu'il nomme la _reflection in action_: le "shift" qui survient lorsqu'un designer est surpris durant le flow de son travail (performance), et penche vers un mode plus conscient d'analyse tout en continuant de performer.
